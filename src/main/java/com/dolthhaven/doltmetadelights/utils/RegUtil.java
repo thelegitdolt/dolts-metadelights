@@ -3,11 +3,16 @@ package com.dolthhaven.doltmetadelights.utils;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 
 public class RegUtil {
+    public static Holder<MobEffect> mobEffect(ResourceLocation location) {
+        return BuiltInRegistries.MOB_EFFECT.getHolder(location).orElseThrow();
+    }
+
     public static Item item(ResourceLocation location) {
         if (BuiltInRegistries.ITEM.keySet().contains(location)) {
             return BuiltInRegistries.ITEM.get(location);

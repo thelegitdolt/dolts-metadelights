@@ -64,6 +64,13 @@ file="META-INF/accesstransformer.cfg"
     side="BOTH"
 
 [[dependencies.${mod_id}]]
+    modId="supplementaries"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+
+[[dependencies.${mod_id}]]
     modId="melancholic_hunger"
     type="optional"
     ordering="AFTER"

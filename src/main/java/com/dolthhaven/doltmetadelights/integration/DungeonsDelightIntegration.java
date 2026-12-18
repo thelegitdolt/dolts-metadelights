@@ -22,6 +22,8 @@ public class DungeonsDelightIntegration {
     public static void makeCleaverAndThrowIt(ItemStack stack, Player player, Level level, double attackDamage, Consumer<Entity> postOps) {
         CleaverEntity cleaver = new CleaverEntity(level, player, stack.copy());
         cleaver.setItem(stack.copy());
+        cleaver.cleaverItem = stack.copy();
+
         ((CleaverItem) DDItems.NETHERITE_CLEAVER.get()).applyEffects(player, stack, cleaver);
         cleaver.setBaseDamage(attackDamage + DMDEnchantments.findThrownCleaverAttackDamage(stack, level.random));
 

@@ -13,7 +13,7 @@ public class DMDMixinPlugin implements IMixinConfigPlugin {
 
     private static boolean supplementariesLoaded() {
         try {
-            Class.forName("net.mehvahdjukaar.supplementaries.Supplementaries");
+            Class.forName("net.mehvahdjukaar.supplementaries.Supplementaries", false, ClassLoader.getPlatformClassLoader());
             return true;
         } catch (ClassNotFoundException e) {
             return false;
@@ -35,7 +35,6 @@ public class DMDMixinPlugin implements IMixinConfigPlugin {
 
     @Override
     public void acceptTargets(Set<String> myTargets, Set<String> otherTargets) {
-
     }
 
     @Override
