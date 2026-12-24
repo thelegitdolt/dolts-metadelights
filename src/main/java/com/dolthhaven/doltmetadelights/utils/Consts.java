@@ -25,6 +25,7 @@ public class Consts {
     public static final ModId BnC = new ModId("brewinandchewin");
     public static final ModId BOP = new ModId("biomesoplenty");
     public static final ModId DUNGEONS_DELIGHT = new ModId("dungeonsdelight");
+    public static final ModId MELANCHOLIC_HUNGER = new ModId("melancholic_hunger");
     public static final ModId MY_NETHERS_DELIGHT = new ModId("mynethersdelight");
     public static final ModId NEAPOLITAN = new ModId("neapolitan");
     public static final ModId QUARK = new ModId("quark");

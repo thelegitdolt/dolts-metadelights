@@ -92,23 +92,5 @@ public class DMDEvents {
         Consts.DD_WARDENZOLA.item$().ifPresent(item -> event.modify(item, builder -> {
             if (Consts.BnC.loaded()) builder.remove(DataComponents.FOOD);
         }));
-
-        int[] numbers = {1, 1, 1, 2, 3, 4, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20};
-
-        for (Item item : BuiltInRegistries.ITEM.stream().toList()) {
-            FoodProperties food = item.getDefaultInstance().get(DataComponents.FOOD);
-            if (food != null) {
-                int nut = food.nutrition();
-                if (nut > 0 && nut <= 21) {
-                    event.modify(item, builder -> {
-                        builder.set(DataComponents.FOOD, copyWithNutrition(food, numbers[nut - 1]));
-                    });
-                }
-            }
-        }
-    }
-
-    private static FoodProperties copyWithNutrition(FoodProperties properties, int newNut) {
-        return new FoodProperties(newNut, properties.saturation(), properties.canAlwaysEat(), properties.eatSeconds(), properties.usingConvertsTo(), properties.effects());
     }
 }
