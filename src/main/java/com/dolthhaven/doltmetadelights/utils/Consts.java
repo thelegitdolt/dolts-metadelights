@@ -25,11 +25,13 @@ public class Consts {
     public static final ModId BnC = new ModId("brewinandchewin");
     public static final ModId BOP = new ModId("biomesoplenty");
     public static final ModId DUNGEONS_DELIGHT = new ModId("dungeonsdelight");
+    public static final ModId FR = new ModId("farmersrespite");
     public static final ModId MELANCHOLIC_HUNGER = new ModId("melancholic_hunger");
     public static final ModId MY_NETHERS_DELIGHT = new ModId("mynethersdelight");
     public static final ModId NEAPOLITAN = new ModId("neapolitan");
     public static final ModId QUARK = new ModId("quark");
     public static final ModId SUPPLEMENTARIES = new ModId("supplementaries");
+    public static final ModId WINDSWEPT = new ModId("windswept");
 
 
     public static final ModResource BULLET_PEPPER = MY_NETHERS_DELIGHT.resource("bullet_pepper");
@@ -45,6 +47,7 @@ public class Consts {
     public static final ModResource DD_WARDENZOLA = DUNGEONS_DELIGHT.resource("wardenzola");
 
     public static final ModResource DESOLATE_DAGGER = ALEXS_CAVES.resource("desolate_dagger");
+    public static final ModResource LAVENDER_TEA = WINDSWEPT.resource("lavender_tea");
     public static final ModResource TENACITY = DUNGEONS_DELIGHT.resource("tenacity");
 
     public static final ResourceLocation IMPENDING_STAB = ALEXS_CAVES.rl("impending_stab");

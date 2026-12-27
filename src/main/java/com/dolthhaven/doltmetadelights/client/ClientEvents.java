@@ -23,13 +23,16 @@ public class ClientEvents {
     @SubscribeEvent
     public static void registerClientExtensions(RegisterClientExtensionsEvent event) {
         event.registerFluidType(new IClientFluidTypeExtensions() {
+            @Override
             public ResourceLocation getStillTexture() {
                 return WardenzolaFluid.WARDENZOLA_STILL_TEXTURE;
             }
 
+            @Override
             public ResourceLocation getFlowingTexture() {
                 return WardenzolaFluid.WARDENZOLA_FLOWING_TEXTURE;
             }
         }, DMDFluids.WARDENZOLA_FLUID_TYPE.get());
+        DMDFluids.LAVENDER_TEA_TYPE.get().initClient(event);
     }
 }

@@ -1,3 +1,1 @@
-- remove a mixin (old)
-- Fix a crash when supplementaries is installed
-- Made it so that if you have tenacity effect from dungeonsdelight you can sprint no matter what happens
+- Added a fluid for Windswept Lavender Tea. Now they can be made in farmer's respite kettles!

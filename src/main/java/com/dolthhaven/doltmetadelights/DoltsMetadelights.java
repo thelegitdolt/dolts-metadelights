@@ -10,6 +10,7 @@ import com.dolthhaven.doltmetadelights.core.data.tag.DMDBlockTags;
 import com.dolthhaven.doltmetadelights.core.data.tag.DMDDataMapsProvider;
 import com.dolthhaven.doltmetadelights.core.data.tag.DMDEnchantTags;
 import com.dolthhaven.doltmetadelights.core.data.tag.DMDItemTags;
+import com.dolthhaven.doltmetadelights.core.other.DMDCommonSetup;
 import com.dolthhaven.doltmetadelights.core.other.DMDConfig;
 import com.dolthhaven.doltmetadelights.core.other.DMDTrackedData;
 import com.dolthhaven.doltmetadelights.core.registry.*;
@@ -25,6 +26,7 @@ import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
+import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.data.DatapackBuiltinEntriesProvider;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
 import org.slf4j.Logger;
@@ -45,6 +47,7 @@ public class DoltsMetadelights {
         registerToAllRegistries(bus);
 
         bus.addListener(this::clientSetup);
+        bus.addListener(this::commonSetup);
         bus.addListener(this::dataSetup);
 
         modContainer.registerConfig(ModConfig.Type.COMMON, DMDConfig.COMMON_SPEC);
@@ -87,6 +90,10 @@ public class DoltsMetadelights {
         boolean includeClient = event.includeClient();
         dataGen.addProvider(includeClient, new DMDBlockStateModel(event));
         dataGen.addProvider(includeClient, new DMDItemModelGen(event));
+    }
+
+    private void commonSetup(FMLCommonSetupEvent event) {
+        event.enqueueWork(DMDCommonSetup::register);
     }
 
     private void clientSetup(FMLClientSetupEvent event) {
