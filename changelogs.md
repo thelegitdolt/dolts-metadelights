@@ -1,1 +1,1 @@
-- Added a fluid for Windswept Lavender Tea. Now they can be made in farmer's respite kettles!
+- Added a fluid for Windswept Lavender Tea & Ginger Tea. Now they can be made in farmer's respite kettles!

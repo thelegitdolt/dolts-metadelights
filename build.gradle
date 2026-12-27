@@ -33,14 +33,14 @@ publishMods {
         client = true
         server = true
         requires("blueprint", "farmers-delight")
-        optional("dungeons-delight", "quark", "biomes-o-plenty", "neapolitan", "my-nethers-delight", "alexs-caves-neo", "abnormals-delight", "brewin-and-chewin", "supplementaries")
+        optional("dungeons-delight", "quark", "biomes-o-plenty", "windsweptmod", "farmers-respite-unofficial-port", "neapolitan", "my-nethers-delight", "alexs-caves-neo", "abnormals-delight", "brewin-and-chewin", "supplementaries")
     }
     modrinth {
         projectId = modrinth_id
         accessToken = providers.gradleProperty("MODRINTH_TOKEN")
         minecraftVersions.add(minecraft_version)
         requires("blueprint", "farmers-delight")
-        optional("dungeons_delight", "quark", "biomes-o-plenty", "neapolitan", "my-nethers-delight", "abnormals-delight", "brewin-and-chewin", "supplementaries")
+        optional("dungeons_delight", "quark", "biomes-o-plenty", "windswept", "farmers-respite-unofficial-port", "neapolitan", "my-nethers-delight", "abnormals-delight", "brewin-and-chewin", "supplementaries")
     }
 }
 
