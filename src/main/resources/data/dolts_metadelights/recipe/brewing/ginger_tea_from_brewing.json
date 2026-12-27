@@ -18,7 +18,7 @@
   "experience": 0.7,
   "ingredients": [
     {
-      "item": "windswept:ginger_roots"
+      "item": "windswept:ginger_root"
     },
     {
       "tag": "c:crops/tea_leaves"
