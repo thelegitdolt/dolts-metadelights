@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "windswept"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersrespite"
+    }
+  ],
+  "type": "farmersrespite:brewing",
+  "base": {
+    "count": 1000,
+    "fluid": "minecraft:water"
+  },
+  "cookingtime": 300,
+  "experience": 0.7,
+  "ingredients": [
+    {
+      "item": "windswept:ginger_roots"
+    },
+    {
+      "tag": "c:crops/tea_leaves"
+    }
+  ],
+  "result": {
+    "count": 1000,
+    "fluid": "dolts_metadelights:ginger_tea"
+  }
+}

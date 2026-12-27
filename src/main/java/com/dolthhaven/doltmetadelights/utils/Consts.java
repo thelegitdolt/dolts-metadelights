@@ -47,7 +47,10 @@ public class Consts {
     public static final ModResource DD_WARDENZOLA = DUNGEONS_DELIGHT.resource("wardenzola");
 
     public static final ModResource DESOLATE_DAGGER = ALEXS_CAVES.resource("desolate_dagger");
+
     public static final ModResource LAVENDER_TEA = WINDSWEPT.resource("lavender_tea");
+    public static final ModResource GINGER_TEA = WINDSWEPT.resource("ginger_tea");
+
     public static final ModResource TENACITY = DUNGEONS_DELIGHT.resource("tenacity");
 
     public static final ResourceLocation IMPENDING_STAB = ALEXS_CAVES.rl("impending_stab");

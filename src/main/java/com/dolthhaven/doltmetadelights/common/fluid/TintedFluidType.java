@@ -1,4 +1,4 @@
-package com.dolthhaven.doltmetadelights.common;
+package com.dolthhaven.doltmetadelights.common.fluid;
 
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;

@@ -34,5 +34,6 @@ public class ClientEvents {
             }
         }, DMDFluids.WARDENZOLA_FLUID_TYPE.get());
         DMDFluids.LAVENDER_TEA_TYPE.get().initClient(event);
+        DMDFluids.GINGER_TEA_TYPE.get().initClient(event);
     }
 }

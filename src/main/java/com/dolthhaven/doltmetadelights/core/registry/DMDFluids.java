@@ -1,8 +1,8 @@
 package com.dolthhaven.doltmetadelights.core.registry;
 
 import com.dolthhaven.doltmetadelights.DoltsMetadelights;
-import com.dolthhaven.doltmetadelights.common.TintedFluidType;
 import com.dolthhaven.doltmetadelights.common.block.WardenzolaFluid;
+import com.dolthhaven.doltmetadelights.common.fluid.TintedFluidType;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.material.FlowingFluid;
 import net.minecraft.world.level.material.Fluid;
@@ -26,8 +26,15 @@ public class DMDFluids {
     public static final DeferredHolder<Fluid, FlowingFluid> LAVENDER_TEA_SOURCE = FLUIDS.register("lavender_tea", () -> new BaseFlowingFluid.Source(DMDFluids.LAVENDER_FLUID_PROPERTIES));
     public static final DeferredHolder<Fluid, FlowingFluid> LAVENDER_TEA_FLOWING = FLUIDS.register("flowing_lavender_tea", () -> new BaseFlowingFluid.Flowing(DMDFluids.LAVENDER_FLUID_PROPERTIES));
 
+    public static final DeferredHolder<FluidType, TintedFluidType> GINGER_TEA_TYPE = FLUID_TYPES.register("ginger_tea_fluid_type", () -> new TintedFluidType(0xff7e2d));
+    public static final DeferredHolder<Fluid, FlowingFluid> GINGER_TEA_SOURCE = FLUIDS.register("ginger_tea", () -> new BaseFlowingFluid.Source(DMDFluids.GINGER_FLUID_PROPERTIES));
+    public static final DeferredHolder<Fluid, FlowingFluid> GINGER_TEA_FLOWING = FLUIDS.register("flowing_ginger_tea", () -> new BaseFlowingFluid.Flowing(DMDFluids.GINGER_FLUID_PROPERTIES));
+
+
     public static final BaseFlowingFluid.Properties WARDENZOLA_FLUID_PROPERTIES = new BaseFlowingFluid.Properties
             (WARDENZOLA_FLUID_TYPE, WARDENZOLA_SOURCE, WARDENZOLA_FLOWING);
+    public static final BaseFlowingFluid.Properties GINGER_FLUID_PROPERTIES = new BaseFlowingFluid.Properties
+            (GINGER_TEA_TYPE, GINGER_TEA_SOURCE, GINGER_TEA_FLOWING);
     public static final BaseFlowingFluid.Properties LAVENDER_FLUID_PROPERTIES = new BaseFlowingFluid.Properties
             (LAVENDER_TEA_TYPE, LAVENDER_TEA_SOURCE, LAVENDER_TEA_FLOWING);
 }
